@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+      <h1>Day 7 Learning: HTML Tables</h1>
+
+    <div>
+        <h2>1. Basic Table Tags</h2>
+        <ul>
+            <li><code>&lt;table&gt;</code> : The main container for the table.</li>
+            <li><code>&lt;tr&gt;</code> : Table Row (creates a horizontal row).</li>
+            <li><code>&lt;th&gt;</code> : Table Header (bold and centered by default).</li>
+            <li><code>&lt;td&gt;</code> : Table Data (the actual content/cells).</li>
+        </ul>
+
+        <h2>2. Table Sections (Semantic)</h2>
+        <ul>
+            <li><code>&lt;thead&gt;</code> : Groups the header content.</li>
+            <li><code>&lt;tbody&gt;</code> : Groups the main body data.</li>
+            <li><code>&lt;tfoot&gt;</code> : Groups the footer content (like totals or discounts).</li>
+        </ul>
+
+        <h2>3. Merging Cells (The Magic)</h2>
+        <ul>
+            <li><strong>colspan</strong> : Merges cells horizontally (across columns). 
+                <br><em>Example: A "Lunch Break" cell that stretches across Monday, Tuesday, and Wednesday.</em>
+            </li>
+            <li><strong>rowspan</strong> : Merges cells vertically (down rows). 
+                <br><em>Example: An Instructor's name that stays in one tall cell while their subjects stack next to it.</em>
+            </li>
+        </ul>
+
+        <h2>4. Table Styling (Inline CSS)</h2>
+        <ul>
+            <li><code>border="1"</code> : Adds a border around cells.</li>
+            <li><code>style="border-collapse: collapse;"</code> : Merges double borders into single lines.</li>
+            <li><code>style="width: 100%;"</code> : Makes the table stretch to the full width of the page.</li>
+        </ul>
+    </div>
+
+    <hr>
+    
+    <a href="../index_of_learning.html">Back to Index</a>
+    
+<hr>
+    <h1>Courses Teaching schedule</h1>
+
+    <table border="3" style="width: 100%;">
+        <thead>
+            <tr>
+                <td></td>
+                <td>Web Tech</td>
+                <td>Java</td>
+                <td>Python</td>
+                <td>Oracle/MySQL</td>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>9 to 10 AM</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>10 to 12 AM</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>12 to 1PM</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>1 to 2PM</td>
+                <td colspan="4">
+                   <center>
+                     --------  LUNCH BREAK -----------
+                   </center>
+                </td>
+                
+            </tr>
+            <tr>
+                <td>2 to 4PM</td>
+                <td colspan="4">
+                    <center>
+                        --------  STUDY HOUR  ------------
+                    </center>
+                </td>
+                
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="5">
+                    <center>
+                        All the Classes will be Scheduled on the Time, Don't be late.
+                    </center>
+                </td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+    <br>
+    <hr>
+
+    <table border="4" style="width: 70%;">
+        <thead>
+            <tr>
+                <th>Instructor</th>
+                <th>Courses</th>
+                <th>Duration</th>
+                <th>Timings</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td rowspan="4">
+                    <center>
+                        Shashank
+                    </center>
+                </td>
+                <td>Core Java</td>
+                <td>8 weeks</td>
+                <td>10 to 11 AM</td>
+            </tr>
+            <!-- 2nd row -->
+            <tr>
+                <td>Advance Java</td>
+                <td>1 week</td>
+                <td>11 to 12 PM</td>
+            </tr>
+            <!-- 3rd row  -->
+            <tr>
+                
+                <td>Java Frameworks Microservices</td>
+                <td>8 weeks</td>
+                <td>6 to 7 PM</td>
+            </tr>
+            <!-- 4 th row  -->
+            <tr>
+                <td>Web Tech</td>
+                <td>12 weeks</td>
+                <td>4 to 5 PM</td>
+            </tr>
+                <!-- 5th row need 4 cells -->
+            <tr>
+                <td rowspan="3">
+                    <center>
+                        Ashok Sir
+                    </center>
+                </td>
+                <td>Forward Deployed Engineer</td>
+                <td>32 weeks</td>
+                <td>6 to 8 AM</td>
+            </tr>
+            <!-- 6th row need only 3 cells  -->
+            <tr>
+                <td>SpringBoot Microservices</td>
+                <td>8 weeks</td>
+                <td>9 to 10 AM</td>
+            </tr>
+             <!-- 7 th row need only 3 cells  -->
+            <tr>
+                <td>Spring AI & Agentic AI</td>
+                <td>3 weeks</td>
+                <td>11 to 12 PM</td>
+            </tr>
+
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="4"> 
+                    <center>
+                        All the Classes are Available both offline and online
+                    </center>
+                </td>
+            </tr>
+        </tfoot>
+
+    </table>
+
+    <hr>
+
+
+
+
+    
+</body>
+</html>
