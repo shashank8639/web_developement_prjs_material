@@ -3,32 +3,86 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Day 8 Learning</title>
 </head>
 <body>
 
     <h1>Day 8 Learning</h1>
 
-    <p>
-        Description list are part of lists
-    </p>
-
+    <!-- DESCRIPTION LIST -->
+    <h2>1. Description Lists (&lt;dl&gt;)</h2>
+    <p>Used for terms and definitions (like an FAQ or dictionary).</p>
+    <ul>
+        <li><code>&lt;dl&gt;</code> : The container for the Description List.</li>
+        <li><code>&lt;dt&gt;</code> : Description Term (the word/term being defined).</li>
+        <li><code>&lt;dd&gt;</code> : Description Details (the explanation/meaning of the term).</li>
+    </ul>
+    
     <dl>
-        <dt>HTML</dt>
-        <dd>HTML is a markup language which provides 
-            structure to the website</dd>
+        <dt><strong>HTML</strong></dt>
+        <dd>HTML is a markup language which provides structure to the website.</dd>
 
-        <dt>CSS</dt>
-        <dd>Cascading Style Sheet used to 
-            make the website colourful</dd>
+        <dt><strong>CSS</strong></dt>
+        <dd>Cascading Style Sheets used to make the website colourful and beautiful.</dd>
 
-
-        <dt>Javascript</dt>
-        <dd>It provides functionality to the website</dd>
+        <dt><strong>JavaScript</strong></dt>
+        <dd>It provides functionality and interactivity to the website.</dd>
     </dl>
 
     <hr>
 
+    <!-- FORMS -->
+    <h2>2. HTML Forms & Input Types</h2>
+    <p>The <code>type</code> attribute changes how the input box behaves. The <code>placeholder</code> shows grey hint text inside the box.</p>
+
+    <form action="#">
+        <label for="name">Name:</label>
+        <input id="name" type="text" placeholder="Enter the name...">
+        <br><br>
+
+        <label for="age">Age:</label>
+        <input id="age" type="number" placeholder="Enter your age">
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input id="email" type="email" placeholder="Enter your email Id">
+        <br><br>
+        
+        <label for="pwd">Password:</label>
+        <input id="pwd" type="password" placeholder="Enter the password">
+        <br><br>
+        
+        <label for="city">City:</label>
+        <input id="city" type="text" placeholder="Enter the city">
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3>Common Input Types Learned:</h3>
+    <ul>
+        <li><code>type="text"</code> : For normal text (Name, City).</li>
+        <li><code>type="number"</code> : Only allows numbers (Age). Shows up/down arrows.</li>
+        <li><code>type="email"</code> : Forces the user to type a valid email format (must have @).</li>
+        <li><code>type="password"</code> : Hides the characters as dots or asterisks.</li>
+    </ul>
+    <p><strong>Placeholder:</strong> The grey text inside the box (e.g., "Enter your name...") that disappears when the user starts typing.</p>
+
+    <hr>
+
+    <!-- BLOCKQUOTE -->
+    <h2>3. Blockquotes (&lt;blockquote&gt;)</h2>
+    <p>Used to quote a large section of text from another source. The browser indents it automatically.</p>
+
+    <blockquote>
+        <em>"The best way to predict the future is to invent it."</em>
+        <br>
+        <strong>— Alan Kay</strong>
+    </blockquote>
+
+    <hr>
     
+    <a href="../index_of_learning.html">Back to Index</a>
+
 </body>
 </html>
