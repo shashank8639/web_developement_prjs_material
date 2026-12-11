@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 9 Learning</title>
+</head>
+<body>
+    <h1>Day 9 Learning</h1>
+
+    <h2>1. Website Architecture: SPA to MPA</h2>
+    <ul>
+        <li><strong>SPA (Single Page Application):</strong> Everything is on one long HTML file, and we use <code>#id</code> links to jump up and down.</li>
+        <li><strong>MPA (Multi-Page Application):</strong> We split the website into multiple files (index.html, courses.html, about.html) and link them using standard <code>&lt;a href="file.html"&gt;</code> tags. The browser reloads the page on every click.</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. Advanced Form Inputs</h2>
+    <ul>
+        <li><code>type="radio"</code> : Allows selecting only <strong>ONE</strong> option (e.g., Gender).</li>
+        <li><code>type="checkbox"</code> : Allows selecting <strong>MULTIPLE</strong> options (e.g., Skills).</li>
+    </ul>
+
+    <h2>3. Form Attributes</h2>
+    <ul>
+        <li><code>required</code> : Forces the user to fill out the field before submitting.</li>
+        <li><code>readonly</code> : The user can see the data but cannot change it.</li>
+        <li><code>name</code> : The label the server uses to identify the data (e.g., <code>name="user"</code>).</li>
+        <li><code>value</code> : The actual data sent to the server. For buttons, it's the text the user clicks.</li>
+    </ul>
+
+    <!-- EXAMPLE OF HOW ATTRIBUTES WORK -->
+    <h3>Example: How <code>name</code> and <code>value</code> work</h3>
+    <p>If a user selects "Female", the data sent to the server will look like this:<br>
+    <code>gender=female</code> (where <code>gender</code> is the name, and <code>female</code> is the value).</p>
+
+    <form action="edit.html">
+        <label for="name">Name:</label>
+        <input id="name" type="text" name="user" placeholder="Enter the name..." required>
+        <br><br>
+
+        <!-- EXAMPLE OF READONLY -->
+        <label for="country">Country:</label>
+        <input id="country" type="text" name="country" value="India" readonly>
+        <br><br>
+
+        <p>Gender:</p>
+        <input id="male" type="radio" name="gender" value="male">
+        <label for="male">Male</label>
+        &nbsp;
+        <input id="female" type="radio" name="gender" value="female">
+        <label for="female">Female</label>
+        <br><br>
+
+        <p>Skills:</p>
+        <input id="html" type="checkbox" name="skills" value="html">
+        <label for="html">HTML</label>
+        &nbsp;
+        <input id="css" type="checkbox" name="skills" value="css">
+        <label for="css">CSS</label>
+        <br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <br><br>
+    <a href="edit.html">
+        <button type="button">Edit</button>
+    </a>
+
+    <hr>
+    <a href="../index_of_learning.html">Back to Index</a>
+</body>
+</html>

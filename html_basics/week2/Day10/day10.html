@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 10 Learning</title>
+</head>
+<body>
+    <h1>Day 10 Learning</h1>
+
+    <h2>1. Layouts using Tables</h2>
+    <p>Before CSS Flexbox existed, developers used tables to put text and images side-by-side. We used this on the Home and Instructors pages.</p>
+    <ul>
+        <li><code>&lt;table style="width: 100%;"&gt;</code> : Creates the layout grid.</li>
+        <li><code>&lt;tr&gt;</code> and <code>&lt;td&gt;</code> : Used to split the screen into columns (e.g., 50% width for image, 50% for text).</li>
+        <li><code>vertical-align: top;</code> : Keeps the text aligned to the top of the cell.</li>
+    </ul>
+
+    <h3>Example: Side-by-Side Layout</h3>
+    <table style="width: 100%; border: 1px solid #ccc; text-align: center;">
+        <tr>
+            <td style="width: 50%; background-color: #eee; padding: 20px;">
+                <strong>Column 1 (Image)</strong>
+            </td>
+            <td style="width: 50%; background-color: #ddd; padding: 20px;">
+                <strong>Column 2 (Text)</strong>
+            </td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <h2>2. Grouping Forms with Fieldset & Legend</h2>
+    <p>When a form has many inputs, we use <code>&lt;fieldset&gt;</code> to draw a box around them, and <code>&lt;legend&gt;</code> to give the box a title.</p>
+    
+    <ul>
+        <li><code>&lt;fieldset&gt;</code> : Draws the border around the group.</li>
+        <li><code>&lt;legend&gt;</code> : The title that sits on the border.</li>
+    </ul>
+
+    <h3>Example: Fieldset in Action</h3>
+    <form action="#">
+        <fieldset style="border: 2px solid #333; padding: 10px;">
+            <legend><strong>Personal Details</strong></legend>
+            
+            <label for="fname">First Name:</label>
+            <input id="fname" type="text" placeholder="John">
+            <br><br>
+
+            <label for="lname">Last Name:</label>
+            <input id="lname" type="text" placeholder="Doe">
+        </fieldset>
+        
+        <br>
+        
+        <fieldset style="border: 2px solid #333; padding: 10px;">
+            <legend><strong>Account Details</strong></legend>
+            
+            <label for="email">Email:</label>
+            <input id="email" type="email" placeholder="john@mail.com">
+        </fieldset>
+    </form>
+
+    <hr>
+    <a href="../index_of_learning.html">Back to Index</a>
+</body>
+</html>
