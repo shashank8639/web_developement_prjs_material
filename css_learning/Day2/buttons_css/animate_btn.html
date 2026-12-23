@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+    <style>
+        .join-btn {
+            background-color: skyblue;
+            color: blue;
+            font-size: 25px;
+            font-weight: bold;
+            padding: 12px 15px;
+            border-radius: 25px;
+            border: 3px solid blue;
+            margin: 12px;
+        }
+
+        /* define blueprint to animate the button */
+
+        @keyframes colorShift {
+            1% { background-color: aqua;
+                 color: black; }
+            50% {
+                background-color: lightcoral;
+                color: red;
+            }
+            100% {
+                background-color: lightblue;
+                color: blue;
+            }
+        }
+
+        .join-btn {
+            animation:  colorShift 6s infinite;
+            animation-delay: 2s;
+        }
+
+        .join-btn:hover {
+            animation-play-state: paused;
+        }
+    </style>
+</head>
+<body>
+    
+        <button class="join-btn">
+            join now
+        </button>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day 4 Learning - Colors & Backgrounds</title>
+</head>
+<body>
+
+    <h1>CSS Day 4 Learning: Colors &amp; Backgrounds</h1>
+
+    <h2>1. Color Values in CSS</h2>
+    <ul>
+        <li><strong>Named Colors:</strong> <code>red</code>, <code>coral</code>, <code>lightblue</code>, <code>white</code>.</li>
+        <li><strong>RGB:</strong> <code>rgb(50, 194, 163)</code> — each channel is 0 to 255.</li>
+        <li><strong>RGBA:</strong> <code>rgba(50, 194, 163, 0.6)</code> — same as RGB + opacity from <code>0.0</code> (transparent) to <code>1.0</code> (solid).</li>
+        <li><strong>Hex:</strong> <code>#00ff00</code> — starts with <code>#</code>, 6 digits using <code>0-9</code> and <code>A-F</code>.</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. How Hex Calculation Works (Base-16 Explained)</h2>
+    
+    <h3>Why FF = 255</h3>
+    <p>In normal decimal (Base-10), the number <code>15</code> means:</p>
+    <p><code>1 × 10 + 5 = 15</code></p>
+
+    <p>In Hexadecimal (Base-16), letters replace numbers above 9: <code>A=10, B=11, C=12, D=13, E=14, F=15</code>. So <code>FF</code> means:</p>
+    <p><code>F × 16 + F = 15 × 16 + 15 = 240 + 15 = 255</code></p>
+
+    <h3>Quick Hex Values</h3>
+    <ul>
+        <li><code>00</code> → 0</li>
+        <li><code>0F</code> → 15</li>
+        <li><code>10</code> → 16</li>
+        <li><code>FF</code> → 255</li>
+    </ul>
+
+    <h3>Putting it together in #RRGGBB</h3>
+    <p><code>#00FF00</code> simply means:</p>
+    <ul>
+        <li><strong>Red = 00</strong> (0)</li>
+        <li><strong>Green = FF</strong> (255)</li>
+        <li><strong>Blue = 00</strong> (0)</li>
+    </ul>
+    <p>Result: Pure Green.</p>
+
+    <h3>Hex vs RGBA</h3>
+    <p>
+        <code>rgba(50, 194, 163, 0.6)</code> is the same color as <code>#32C2A3</code>, 
+        just with <strong>60% opacity</strong> added (0.6 alpha).
+    </p>
+    <p>
+        <em>Tip:</em> You can get these values directly from Chrome DevTools Color Picker 
+        (Right-click → Inspect → click the color square in the Styles panel).
+    </p>
+
+    <hr>
+
+    <h2>3. Hex Digit Table (Decimal vs Hex)</h2>
+    <table border="2" cellpadding="8" cellspacing="0" style="border-collapse: collapse;">
+        <thead>
+            <tr>
+                <th>Decimal (RGB)</th>
+                <th>0</th>
+                <th>1</th>
+                <th>2</th>
+                <th>3</th>
+                <th>4</th>
+                <th>5</th>
+                <th>6</th>
+                <th>7</th>
+                <th>8</th>
+                <th>9</th>
+                <th>10</th>
+                <th>11</th>
+                <th>12</th>
+                <th>13</th>
+                <th>14</th>
+                <th>15</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Hex Digit</strong></td>
+                <td>0</td>
+                <td>1</td>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+                <td>7</td>
+                <td>8</td>
+                <td>9</td>
+                <td>A</td>
+                <td>B</td>
+                <td>C</td>
+                <td>D</td>
+                <td>E</td>
+                <td>F</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>Common Color Examples</h3>
+    <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse;">
+        <thead>
+            <tr>
+                <th>Color</th>
+                <th>Hex</th>
+                <th>RGB</th>
+                <th>Meaning</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Red</td>
+                <td><code>#FF0000</code></td>
+                <td><code>rgb(255, 0, 0)</code></td>
+                <td>FF Red, 00 Green, 00 Blue</td>
+            </tr>
+            <tr>
+                <td>Green</td>
+                <td><code>#00FF00</code></td>
+                <td><code>rgb(0, 255, 0)</code></td>
+                <td>00 Red, FF Green, 00 Blue</td>
+            </tr>
+            <tr>
+                <td>Blue</td>
+                <td><code>#0000FF</code></td>
+                <td><code>rgb(0, 0, 255)</code></td>
+                <td>00 Red, 00 Green, FF Blue</td>
+            </tr>
+            <tr>
+                <td>Black</td>
+                <td><code>#000000</code></td>
+                <td><code>rgb(0, 0, 0)</code></td>
+                <td>No light</td>
+            </tr>
+            <tr>
+                <td>White</td>
+                <td><code>#FFFFFF</code></td>
+                <td><code>rgb(255, 255, 255)</code></td>
+                <td>All channels full</td>
+            </tr>
+            <tr>
+                <td>Teal (60% opacity)</td>
+                <td><code>#32C2A3</code></td>
+                <td><code>rgba(50, 194, 163, 0.6)</code></td>
+                <td>Same RGB, 60% opacity</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <h2>4. Background Image Properties</h2>
+    <ul>
+        <li><code>background-image: url("courses.jpg");</code> — sets the image.</li>
+        <li><code>background-size: contain;</code> — shows the entire image inside the box; empty space may remain.</li>
+        <li><code>background-size: cover;</code> — fills the entire box; edges may be cropped.</li>
+        <li><code>background-size: 100% 100%;</code> — stretches image to exact width and height.</li>
+        <li><code>background-repeat: no-repeat;</code> — prevents the image from tiling/repeating.</li>
+        <li><code>background-position: center;</code> — places image in the center.</li>
+    </ul>
+
+    <hr>
+
+    <h2>5. Trainer Cards &amp; Circular Images</h2>
+    <ul>
+        <li><code>border-radius: 50%;</code> turns a square <code>div</code> into a circle.</li>
+        <li><code>background-image</code> + <code>background-size: cover</code> + <code>background-position: center</code> fills the circle with a trainer photo.</li>
+        <li><code>box-shadow</code> + <code>:hover</code> with <code>transform: translateY(-8px) scale(1.03)</code> lifts the card.</li>
+    </ul>
+
+    <hr>
+    <a href="../index_of_learning.html">Back to Index</a>
+
+</body>
+</html>

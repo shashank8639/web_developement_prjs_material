@@ -1,0 +1,98 @@
+header {
+    height: 280px;
+    background-color: rgb(26, 159, 236);
+    text-align: center;
+    padding-top: 30px;
+}
+header h1 {
+    font-size: 46px;
+}
+header span {
+    font-size: 20px;
+    margin-right: 25px;
+    background-color: blue;
+    padding: 12px 18px;
+    color: white;
+    border-radius: 25px;
+    font-style: italic;
+}
+.card-table {
+    margin: 30px auto;
+    border-spacing: 25px;
+}
+
+.card {
+    width: 260px;
+    background-color: lightblue;
+    padding: 20px;
+    text-align: center;
+    vertical-align: top;
+    box-shadow: 0 6px 10px lightgray;
+    border-radius: 15px;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.05);
+    box-shadow: 0 15px 30px gray;
+}
+
+footer {
+    margin-top: 60px;
+    font-size: 18px;
+    place-content: center;
+    text-align: center;
+}
+
+.section-heading {
+    text-align: center;
+    font-size: 28px;
+    margin-top: 40px;
+}
+.feature-table {
+    margin: 20px auto;
+    border-spacing: 20px;
+}
+.feature-box {
+    width: 260px;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid rgb(32, 90, 197);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px lightgray;
+    vertical-align: top;
+    transition: transform 0.3s;
+}
+.feature-box:hover {
+    transform: translateY(-8px) scale(1.03);
+}
+
+/* trainer cards styling */
+.trainer-grid {
+    margin: 20px auto;
+    border-spacing: 25px; /*  to get space bw cells */
+}
+.trainer-card {
+    width: 260px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 10px lightgray;
+    border-radius: 20px;
+}
+
+.trainer-pic {
+    width: 130px;
+    height: 130px;
+    background-position: center;
+    background-size: cover;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 5px solid rgb(231, 41, 139);
+}
+.pic-suresh {
+    background-image: url(suresh.webp);
+}
+
+.trainer-card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 15px 25px gray;
+}

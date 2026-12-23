@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS props</title>
+
+    <style>
+        .box {
+            width: 150px;
+            height: 150px;
+            background-color: coral;
+            font-size: 25px;
+            font-weight: bold;
+            text-align: center;
+            place-content: center;
+        }
+        .pos:hover {
+            transform: translateX(30px) translateY(20px);
+        }
+
+        .rotate-pos:hover {
+            transform: rotate(15deg);
+        }
+
+        .neg:hover {
+            transform: translateX(-30px) translateY(-20px);
+        }
+        
+        .rotate-neg:hover {
+            transform: rotate(-15deg);
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="box pos">+X+Y (towards right and  towards down) </div>
+
+    <br>
+    <br>
+    <div class="box rotate-pos">+15deg (Clockwise) </div>
+
+    <hr>
+
+    <div class="box neg">-X-Y (towards Left and Upside)</div>
+
+    <br>
+
+    <div class="box rotate-neg">-15deg (Anti-Clockwise)</div>
+
+
+    <hr>
+    <br><br>
+
+    <style>
+        .outer-box {
+            width: 300px;
+            height: 200px;
+            padding: 20px;
+            background-color: coral;
+            perspective: 400px;
+            margin-left: 100px;
+        }
+        .in-box {
+            background-color: blue;
+            width: 100px;
+            height: 60px;
+            transform: translateZ(90px);
+        }
+    </style>
+
+    <div class="outer-box">
+        <div class="in-box">Inner Content</div>
+    </div>
+
+    <hr>
+    <br><br>
+
+    <style>
+        .s-box {
+            height: 150px;
+            width: 150px;
+            background-color: red;
+            place-content: center;
+            text-align: center;
+            font-weight: bold;
+            margin-left: 50px;
+        }
+        .scale1:hover{
+            transform: scale(1.2);
+        }
+        .scale2:hover {
+            transform: scaleX(1.3);
+        }
+    </style>
+    <div class="s-box scale1">
+        Red box
+    </div>
+    <br>
+    <div class="s-box scale2">
+        Red box
+
+    </div>
+
+    <hr>
+    <style>
+        .combine-box:hover {
+            transform: translateY(-15px) scale(1.3);
+        }
+    </style>
+
+    <br><br>
+    <div class="s-box combine-box">
+        Red box
+    </div>
+    <div class="box">
+
+    </div>
+
+</body>
+</html>

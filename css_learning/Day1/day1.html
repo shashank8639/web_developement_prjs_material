@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day 1 Learning</title>
+</head>
+<body>
+
+    <h1>CSS Day 1 Learning</h1>
+
+    <p>
+        Today we started <strong>CSS (Cascading Style Sheets)</strong> to style our HTML pages.
+        We learned how to select elements and apply styles using different methods.
+    </p>
+
+    <hr>
+
+    <h2>1. Three Ways to Apply CSS</h2>
+    <ul>
+        <li><strong>Inline CSS:</strong> Written directly inside the HTML tag using <code>style="property: value;"</code>.</li>
+        <li><strong>Internal CSS:</strong> Written inside a <code>&lt;style&gt;</code> tag in the <code>&lt;head&gt;</code> section.</li>
+        <li><strong>External CSS:</strong> Written in a separate <code>.css</code> file and linked using <code>&lt;link rel="stylesheet" href="style.css"&gt;</code>.</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. CSS Selectors</h2>
+    <ul>
+        <li><strong>HTML Tag / Element Selector:</strong> Targets all elements of that tag (e.g., <code>button { background-color: red; }</code>).</li>
+        <li><strong>Class Selector (<code>.</code>):</strong> Targets elements with a matching <code>class="name"</code> attribute (e.g., <code>.swiggy { background-color: blue; }</code>). Can be used on multiple elements.</li>
+        <li><strong>ID Selector (<code>#</code>):</strong> Targets one unique element with a matching <code>id="name"</code> (e.g., <code>#my-zomato { background-color: lightcoral; }</code>). Must be unique per page.</li>
+    </ul>
+
+    <hr>
+
+    <h2>3. CSS Properties Practiced</h2>
+    <ul>
+        <li><code>background-color</code> : Named colors, <code>rgb()</code>, and hex colors.</li>
+        <li><code>color</code> : Text color inside the button.</li>
+        <li><code>font-size</code> : Size of the text (e.g., <code>25px</code>).</li>
+        <li><code>font-weight</code> : Makes text bold (<code>bold</code>).</li>
+        <li><code>border</code> : Removes or styles borders (<code>border: none;</code>).</li>
+        <li><code>border-radius</code> : Rounds the corners (<code>48px</code> makes a pill shape).</li>
+        <li><code>margin</code> : Space outside the element (supports shorthand: top right bottom left).</li>
+        <li><code>padding</code> : Space inside the element, around the text (supports shorthand: top right bottom left).</li>
+    </ul>
+
+    <hr>
+
+    <h2>4. Shorthand Example</h2>
+    <p>
+        Instead of writing four separate margin lines:
+        <br>
+        <code>margin-top: 45px; margin-right: 50px; margin-bottom: 0px; margin-left: 45px;</code>
+        <br>
+        We can write shorthand:
+        <br>
+        <code>margin: 45px 50px 0px 45px;</code> (Order: Top, Right, Bottom, Left)
+    </p>
+
+    <hr>
+
+     <footer>
+        <center>
+            <p><a href="../index_tracker.html">← Back to Main HTML Index</a></p>
+            <small>&copy; 2024 CSS Learning Tracker</small>
+        </center>
+    </footer>
+</body>
+</html>

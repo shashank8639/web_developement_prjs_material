@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day 3 Learning - Transforms Revision</title>
+</head>
+<body>
+
+    <h1>CSS Day 3 Learning: Transform Revision</h1>
+
+    <p>
+        Today we revised CSS <strong>Transform</strong> properties using boxes and hover effects.
+        Transforms change how an element looks visually without affecting surrounding elements.
+    </p>
+
+    <hr>
+
+    <h2>1. Positive (+) vs Negative (-) Values</h2>
+    <ul>
+        <li><strong>translateX(+30px):</strong> Moves <strong>right</strong>.</li>
+        <li><strong>translateX(-30px):</strong> Moves <strong>left</strong>.</li>
+        <li><strong>translateY(+20px):</strong> Moves <strong>down</strong>.</li>
+        <li><strong>translateY(-20px):</strong> Moves <strong>up</strong>.</li>
+        <li><strong>rotate(+15deg):</strong> Rotates <strong>clockwise</strong>.</li>
+        <li><strong>rotate(-15deg):</strong> Rotates <strong>anti-clockwise</strong>.</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. 2D Transforms Practiced</h2>
+    <ul>
+        <li><code>transform: translateX(30px) translateY(20px);</code> — moves right and down together.</li>
+        <li><code>transform: translateX(-30px) translateY(-20px);</code> — moves left and up together.</li>
+        <li><code>transform: rotate(15deg);</code> — clockwise tilt.</li>
+        <li><code>transform: rotate(-15deg);</code> — anti-clockwise tilt.</li>
+        <li><code>transform: scale(1.2);</code> — zooms bigger by 20%.</li>
+        <li><code>transform: scaleX(1.3);</code> — stretches only width by 30%.</li>
+        <li><code>transform: translateY(-15px) scale(1.3);</code> — combines moving up and scaling together.</li>
+    </ul>
+
+    <hr>
+
+    <h2>3. 3D Transform &amp; Perspective</h2>
+    <ul>
+        <li><code>perspective: 400px;</code> on the outer box gives depth (like looking into a 3D room).</li>
+        <li><code>transform: translateZ(90px);</code> on the inner box pushes it closer to the viewer along the Z-axis.</li>
+        <li>Without <code>perspective</code>, <code>translateZ()</code> has no visible 3D depth effect.</li>
+    </ul>
+
+    <hr>
+
+    <h2>4. Other CSS Keys Used</h2>
+    <ul>
+        <li><code>place-content: center;</code> — centers content inside a box (used on <code>.box</code> and <code>.s-box</code>).</li>
+        <li><code>:hover</code> — triggers the transform when the mouse moves over the box.</li>
+    </ul>
+
+    <hr>
+    <a href="../index_of_learning.html">Back to Index</a>
+
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day 2 Learning</title>
+</head>
+<body>
+
+    <h1>CSS Day 2 Learning</h1>
+
+    <h2>1. Pseudo-Classes (Interactive States)</h2>
+    <ul>
+        <li><code>:hover</code> : Applies styles when the user moves the mouse over an element.</li>
+        <li><code>:active</code> : Applies styles at the exact moment the user clicks/holds the mouse button down.</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. Transitions (Smooth Changes)</h2>
+    <p>
+        <code>transition</code> makes a property change smoothly instead of jumping instantly.
+    </p>
+    <ul>
+        <li>Syntax: <code>transition: property duration;</code></li>
+        <li>Can animate multiple properties separated by commas:
+            <br><code>transition: background-color 2s, color 4s;</code>
+        </li>
+    </ul>
+
+    <hr>
+
+    <h2>3. Box Shadow & 3D Button Effect</h2>
+    <ul>
+        <li><code>box-shadow: x-offset y-offset blur spread color;</code></li>
+        <li>Example: <code>box-shadow: 10px 20px 5px black;</code> gives a raised 3D look.</li>
+        <li>When pressed (<code>:active</code>), we remove the shadow (<code>box-shadow: none;</code>) and shift with margin to make the button look pressed down.</li>
+    </ul>
+
+    <hr>
+
+    <h2>4. Keyframe Animations</h2>
+    <p>
+        <code>@keyframes</code> defines a blueprint of styles over time, and <code>animation</code> runs it.
+    </p>
+    <ul>
+        <li><code>@keyframes colorShift { ... }</code> : defines percentage stages (<code>1%</code>, <code>50%</code>, <code>100%</code>).</li>
+        <li><code>animation: colorShift 6s infinite;</code> : runs for 6 seconds and repeats forever.</li>
+        <li><code>animation-delay: 2s;</code> : waits 2 seconds before starting.</li>
+        <li><code>animation-play-state: paused;</code> on <code>:hover</code> pauses the animation while hovering.</li>
+    </ul>
+
+    <hr>
+
+ <footer>
+        <center>
+            <p><a href="../index_tracker.html">← Back to Main HTML Index</a></p>
+            <small>&copy; 2024 CSS Learning Tracker</small>
+        </center>
+    </footer>
+</body>
+</html>
