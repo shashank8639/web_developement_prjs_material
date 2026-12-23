@@ -225,7 +225,7 @@ Consolidated PDF notes for reference and revision.
 | Resource | Description |
 | :--- | :--- |
 | [HTML Notes](html_notes/) | HTML fundamentals and advanced HTML study materials |
-| [CSS Notes](CSS_Day_1_to_4_Notes.pdf) | CSS fundamentals and styling study materials |
+| [CSS Notes](css_notes/CSS_Day_1_to_4_Notes.pdf) | CSS fundamentals and styling study materials |
 
 ---
 
