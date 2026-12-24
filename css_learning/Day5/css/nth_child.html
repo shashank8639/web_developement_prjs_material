@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .mylist1 li:nth-child(1){
+            background-color: red;
+        }
+        .mylist1 li:nth-child(6){
+            background-color: yellow;
+        }
+    </style>
+    <ul class="mylist1">
+        <li>box 1</li>
+        <li>box 2</li>
+        <li>box 3</li>
+        <li>box 4</li>
+        <li>box 5</li>
+        <li>box 6</li>
+        <li>box 7</li>
+        <li>box 8</li>
+        <li>box 9</li>
+        <li>box 10</li>
+    </ul>
+    
+    <hr>
+    <style>
+        .mylist2 li:nth-child(even){
+            background-color: gray;
+        }
+        .mylist2 li:nth-child(odd){
+            background-color: lightgray;
+        }
+    </style>
+
+    <ul class="mylist2">
+        <li>line 1</li>
+        <li>line 2</li>
+        <li>line 3</li>
+        <li>line 4</li>
+        <li>line 5</li>
+        <li>line 6</li>
+        <li>line 7</li>
+        <li>line 8</li>
+        <li>line 9</li>
+        <li>line 10</li>
+    </ul>
+
+    <hr>
+
+    <h2>The nth last child mentioned from last . if value 2 is given of 10 (9th is selected)</h2>
+    <style>
+        .mylist3 li:nth-last-child(2){
+            background-color: red;
+        }
+        .mylist3 li:nth-last-child(5){
+            background-color: green;
+        }
+    </style>
+
+    <ul class="mylist3">
+        <li>line 1</li>
+        <li>line 2</li>
+        <li>line 3</li>
+        <li>line 4</li>
+        <li>line 5</li>
+        <li>line 6</li>
+        <li>line 7</li>
+        <li>line 8</li>
+        <li>line 9</li>
+        <li>line 10</li>
+    </ul>
+
+
+</body>
+</html>

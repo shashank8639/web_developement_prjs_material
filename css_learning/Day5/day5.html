@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day 5 Learning</title>
+</head>
+<body>
+
+    <h1>CSS Day 5 Learning: Advanced Selectors</h1>
+
+    <p>
+        Today we learned how to target elements based on their <strong>position</strong>,
+        <strong>type</strong>, and <strong>relationship</strong> to other elements—without adding extra classes.
+    </p>
+
+    <hr>
+
+    <h2>1. Positional Pseudo-Classes</h2>
+    <ul>
+        <li><code>:nth-child(n)</code> : Selects the nth child inside a parent (counts all elements regardless of type).</li>
+        <li><code>:nth-child(even)</code> / <code>:nth-child(odd)</code> : Selects even or odd positions.</li>
+        <li><code>:nth-child(3n)</code> : Every 3rd element (3, 6, 9...).</li>
+        <li><code>:nth-child(3n + 2)</code> : Starts at 2, then every 3rd (2, 5, 8...).</li>
+        <li><code>:nth-last-child(2)</code> : Counts from the <strong>end</strong>. In a list of 10, <code>2</code> selects the 9th element.</li>
+        <li><code>:nth-of-type(2n)</code> : Counts only elements of the <strong>same type</strong> (ignores other tags).</li>
+    </ul>
+
+    <h3>Example learned in class:</h3>
+    <ul>
+        <li><code>.card div:nth-child(2)</code> → selects the 2nd child only if it is a <code>div</code>.</li>
+        <li><code>.card p:nth-of-type(2n)</code> → selects every 2nd paragraph, ignoring headings/blocks between them.</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. CSS Combinators (Relationships)</h2>
+    <ul>
+        <li><strong>Descendant (space):</strong> <code>.cards2 p</code> → selects all paragraphs inside <code>.cards2</code>, at any depth.</li>
+        <li><strong>Child (<code>&gt;</code>):</strong> <code>.cards3 &gt; p</code> → selects only <strong>immediate</strong> child paragraphs. Paragraphs inside a nested <code>&lt;section&gt;</code> are ignored.</li>
+        <li><strong>Adjacent Sibling (<code>+</code>):</strong> <code>.cards4 h2 + p</code> → selects only the <strong>first paragraph immediately after</strong> <code>h2</code>.</li>
+        <li><strong>General Sibling (<code>~</code>):</strong> <code>.cards5 h3 ~ p</code> → selects <strong>all paragraph siblings</strong> after <code>h3</code> (skips spans).</li>
+    </ul>
+
+    <hr>
+
+    <h2>3. Key Takeaway</h2>
+    <ul>
+        <li><code>:nth-child</code> counts <strong>all</strong> children.</li>
+        <li><code>:nth-of-type</code> counts only elements of the <strong>same tag</strong>.</li>
+        <li><code>&gt;</code> = immediate child only.</li>
+        <li><code>+</code> = one immediate sibling.</li>
+        <li><code>~</code> = all following siblings of that type.</li>
+    </ul>
+
+    <hr>
+    <a href="../index_of_learning.html">Back to Index</a>
+
+</body>
+</html>

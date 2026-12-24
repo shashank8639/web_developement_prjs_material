@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <style>
+        .card div:nth-child(2){
+            background-color: lightgreen;
+        }
+        .card p:nth-of-type(2n){
+            background-color: lightcoral;
+        }
+    </style>
+    <div class="card">
+        <div>The block element 1</div>
+        <div>The block element 2</div>
+        <div>The block element 2</div>
+        <p>This is Para 1</p>
+        <h3>Heading 1</h3>
+        <p>This is Para 2</p>
+        <h3>Heading 2</h3>
+        <p>This is Para 3</p>
+        <h3>Heading 3</h3>
+        <p>This is Para 4</p>
+    </div>
+
+    <hr>
+    <h2>targetting particular elements</h2>
+
+    <style>
+        .cards2 .box{
+            background-color: lightgreen;
+        }
+        .cards2 p{
+            background-color: lightcoral;
+        }
+    </style>
+    <div class="cards2">
+        <div class="box">The block element 1</div>
+        <p>This is para 1</p>
+        <div class="box">The block element 2</div>
+        <p>This is para 2</p>
+        <div class="box">The block element 3</div>
+        <p>This is para 3</p>
+        <div class="box">The block element 4</div>
+        <p>This is para 4</p>
+    </div>
+
+    <hr>
+    <h3>Targetting immediate child with (>)</h3>
+
+    <style>
+        .cards3 {
+            border: 5px solid green;
+            padding: 20px;
+        }
+        .cards3 p{
+            background-color: lightblue;
+        }
+        .cards3 section{
+            border: 5px solid red;
+            padding: 10px;
+        }
+        .cards3 > p {
+            font-size: 24px;
+        }
+    </style>
+    <div class="cards3">
+        <p>This is para 1</p>
+        <div>The block element 1</div>
+        <p>This is para 2</p>
+        <div>The block element 2</div>
+       
+        <section>
+             <p>This is para 3</p>
+            <div>The block element 3</div>
+            
+            <p>This is para 4</p>
+        </section>
+    </div>
+
+    <hr>
+
+    <h3>Adjacent Sibling with (+)</h3>
+    <p>Task: apply colors and font-size for h2 and 1st paragraph only</p>
+
+    <style>
+        .cards4 h2+p{
+            background-color: lightblue;
+            font-weight: bold;
+            font-style: italic;
+            margin-left: 15px;
+            text-align: center;
+        }
+    </style>
+    <div class="cards4">
+        <h2>Heading level 2</h2>
+        <p>This is para 1</p>
+        <p>This is para 2</p>
+        <p>This is para 3</p>
+    </div>
+
+    <small>With (+) only one sibling can be selected </small>
+    <hr>
+    <h2>General sibling Combinator (~)</h2>
+
+    <p>Task: select the paragraph siblings of h3 heading</p>
+
+    <style>
+        .cards5 h3~p{
+            background-color: red;
+        }
+    </style>
+    <div class="cards5">
+        <h3>Heading level 3</h3>
+        <p>This is para 1</p>
+        <span>this is span 1</span>
+        <p>This is para 2</p>
+        <span>this is span 2</span>
+        <p>This is para 3</p>
+         <span>this is span 3</span>
+        <p>This is para 4</p>
+       
+    </div>
+
+
+</body>
+</html>
