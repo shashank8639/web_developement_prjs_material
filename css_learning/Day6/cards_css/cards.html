@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <style>
+        .card{
+           width: 320px;
+           height: 430px;
+           background-color: lightblue;
+           border-radius: 15px;
+           box-shadow: 0 5px 10px gray;
+           
+        }
+        .card .banner{
+            background: linear-gradient(
+                to bottom right,
+                rgb(46, 46, 243),
+                rgb(55, 134, 245)
+            );
+            padding: 30px 15px;
+            text-align: center;
+            color: white;
+        }
+        .banner h2{
+            font-size: 26px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .banner p{
+            word-spacing: 5px;
+            letter-spacing: 1px;
+        }
+        .content{
+            padding: 20px;
+        }
+        .content h2{
+            font-size: 22px;
+        }
+        .content .description{
+            word-spacing: 2px;
+            font-size: 15px;
+        }
+        .price {
+            font-weight: bold;
+            text-align: center;
+        }
+        button{
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(
+                to right,
+                rgb(23, 23, 173),
+                aqua);
+            font-size: 15px;
+            font-weight: bold;
+            color: white;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+    </style>
+    <div class="card">
+        <div class="banner">
+            <h2>Web Development</h2>
+            <p>HTML CSS  Javascript React</p>
+        </div>
+        <div class="content">
+            <h2>FullStack Development</h2>
+            <p class="description">
+                Learn to build modern websites using HTML, 
+                CSS and Javascript,React 
+                with Real-time projects
+            </p>
+
+            <p class="price">₹4,999</p>
+            <button>Enroll now</button>
+        </div>
+    </div>
+</body>
+</html>

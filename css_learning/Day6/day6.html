@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day 6 Learning - Gradients</title>
+</head>
+<body>
+
+    <h1>CSS Day 6 Learning: Gradient Functions</h1>
+
+    <p>
+        Today we learned how to create smooth color transitions using <strong>linear-gradient()</strong> 
+        and <strong>radial-gradient()</strong>, and applied them to a course card, buttons, and circular shapes.
+    </p>
+
+    <hr>
+
+    <h2>1. Linear Gradient</h2>
+    <p>Creates a straight-line color transition. Can use direction keywords or degrees.</p>
+
+    <h3>Direction Keywords</h3>
+    <ul>
+        <li><code>linear-gradient(red, yellow, green)</code> — top to bottom (default)</li>
+        <li><code>linear-gradient(to right, red, yellow)</code> — left to right</li>
+        <li><code>linear-gradient(to left, red, yellow)</code> — right to left</li>
+        <li><code>linear-gradient(to top right, red, yellow, green)</code> — diagonal up</li>
+        <li><code>linear-gradient(to bottom right, red, yellow, green)</code> — diagonal down</li>
+    </ul>
+
+    <h3>Using Degrees</h3>
+    <ul>
+        <li><code>linear-gradient(90deg, blue, lightblue)</code> — left to right</li>
+        <li><code>linear-gradient(45deg, blue, lightblue)</code> — bottom-left to top-right</li>
+        <li><code>linear-gradient(270deg, blue, lightblue)</code> — right to left</li>
+        <li><code>linear-gradient(135deg, blue, lightblue)</code> — top-left to bottom-right</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. Radial Gradient</h2>
+    <p>Creates a circular or elliptical color spread starting from a center point.</p>
+    <ul>
+        <li><code>radial-gradient(circle, red, yellow)</code> — circle at center</li>
+        <li><code>radial-gradient(circle at top left, blue, yellow)</code> — circle starting at top-left</li>
+        <li><code>radial-gradient(circle at bottom right, red, yellow)</code> — circle at bottom-right</li>
+        <li><code>radial-gradient(circle at top right, red, yellow)</code> — circle at top-right</li>
+        <li><code>radial-gradient(ellipse at top, red, yellow)</code> — oval shape from top</li>
+        <li><code>radial-gradient(circle closest-side at 25% 25%, red, yellow)</code> — sized to closest side</li>
+    </ul>
+
+    <hr>
+
+    <h2>3. Applied in the Course Card</h2>
+    <ul>
+        <li><code>background: linear-gradient(to bottom right, rgb(46,46,243), rgb(55,134,245));</code> on the banner.</li>
+        <li><code>background: linear-gradient(to right, rgb(23,23,173), aqua);</code> on the Enroll button.</li>
+        <li><code>border-radius: 50%;</code> + <code>radial-gradient(circle at top left, white, red, yellow)</code> created a glowing ball.</li>
+        <li><code>box-shadow: 10px 15px 20px gray;</code> added depth to the ball and card.</li>
+    </ul>
+
+    <h2>4. Text Spacing Properties Used</h2>
+    <ul>
+        <li><code>letter-spacing: 1px;</code> — space between letters.</li>
+        <li><code>word-spacing: 5px;</code> — space between words.</li>
+        <li><code>text-transform: uppercase;</code> — capital letters for headings and buttons.</li>
+    </ul>
+
+    <hr>
+    <a href="../index_of_learning.html">Back to Index</a>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .table1 tr td{
+            width: 230px;
+            height: 230px;
+            background-color: blue;
+            font-size: 22px;
+            place-content: center;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        tr:nth-child(1) > td:nth-child(1){
+            background: radial-gradient(circle, red, yellow);
+        }
+         tr:nth-child(1) > td:nth-child(2){
+            background: radial-gradient(circle at top left, blue, yellow);
+        }
+         tr:nth-child(2) > td:nth-child(1){
+            background: radial-gradient(circle at bottom right, red, yellow);
+        }
+         tr:nth-child(2) > td:nth-child(2){
+            background: radial-gradient(circle at top right, red, yellow);
+        }
+         tr:nth-child(3) > td:nth-child(1){
+            background: radial-gradient(ellipse at top, red, yellow);
+        }
+         tr:nth-child(3) > td:nth-child(2){
+            background: radial-gradient(circle closest-side at 25% 25%, red, yellow);
+        }
+    </style>
+    <fieldset>
+        <legend>Using radial for locating shapes inside colors</legend>
+        <table class="table1">
+            <tr>
+                <td>
+                    <p>Left to Right</p>
+                </td>
+                <td>
+                    <p>Towards Top right</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>Left to Right</p>
+                </td>
+                <td>
+                    <p>Towards Top right</p>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <p>Left to Right</p>
+                </td>
+                <td>
+                    <p>Towards Top right</p>
+                </td>
+            </tr>
+        </table>
+    </fieldset>
+
+</body>
+</html>
