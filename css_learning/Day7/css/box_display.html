@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+
+        .box1 {
+            width: 360px;
+            padding: 0px 10px;
+            margin: 0px 10px;
+            background-color: aqua;
+            text-align: center;
+        }
+    </style>
+
+    <div class="box1">
+        Content 360px + padding (left + right = 20px) + margin (left +right = 20px) <br>
+
+        Occupied space = 360 +20 +20 = 400px
+    </div>
+
+    <hr>
+    <style>
+        .box2 {
+            width: 360px;
+            padding: 0px 10px;
+            margin: 0px 10px;
+            background-color: aqua;
+            text-align: center;
+            box-sizing: border-box;
+        }
+    </style>
+
+    <div class="box2">
+
+        Content 360px <br>
+        padding (left + right = 20px) <br>
+        margin (left +right = 20px) <br>
+
+        Occupied space = 360 - 20px -20px = 320px
+    </div>
+
+
+</body>
+</html>

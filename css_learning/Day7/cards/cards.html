@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .card{
+            width: 300px;
+            padding: 25px;
+
+            background: radial-gradient(
+                ellipse at top left,
+                rgb(48, 89, 239),
+                rgb(20, 73, 172),
+                rgb(8, 42, 104)
+            );
+            color: white;
+            text-align: center;
+            border: 3px solid goldenrod;
+            border-radius: 20px;
+            box-shadow: 5px 10px 20px gray;
+
+        }
+
+        .logo{
+            width: 90px;
+            height: 90px;
+            margin: 0px auto;
+
+            background: radial-gradient(
+                circle at top,
+                rgba(244, 162, 48, 0.921),
+                rgb(224, 168, 26),
+                rgb(230, 178, 22)
+            );
+
+            color: rgb(122, 90, 8);
+            place-content: center;
+            border-radius: 50%;
+            font-size: 50px;
+            padding-bottom: 5px;
+            animation: glow 1.5s infinite;
+            transition: transform 0.6s;
+        }
+        .logo:hover{
+            transform: rotate(360deg);
+        }
+
+        h1{
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: gold;
+        }
+        .subtitle{
+            font-size: 18px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+        .description{
+            word-spacing: 2px;
+            color: gold;
+            line-height: 1.5;
+            letter-spacing: 2px;
+        }
+        .price{
+            font-size: 35px;
+            font-weight: bold;
+            color: gold;
+        }
+        .duration{
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 13px;
+        }
+
+        @keyframes glow {
+            0% { background-color: rgb(198, 170, 12); 
+                box-shadow: 0 0 5px gold;
+            }
+            50% {
+                background-color: rgb(227, 198, 35);
+                box-shadow: 0 0 25px gold;
+            }
+            100% {
+                background-color: rgb(180, 154, 10);
+                box-shadow: 0 0 5px gold;
+            }
+        }
+
+        button{
+            width: 100%;
+            padding: 15px;
+            border-radius: 30px;
+            border: none;
+            font-weight: bold;
+            letter-spacing: 2px;
+
+            background: radial-gradient(
+                ellipse,
+                gold,
+                goldenrod
+            );
+            cursor: pointer;
+            transition: transform 0.3s;
+            animation: glow 1.5s infinite;
+        }
+        button:hover{
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    
+
+    <div class="card">
+        <div class="logo">★</div>
+        <h1>Premium</h1>
+        <p class="subtitle">Membership</p>
+        <p class="description">
+            Unlock exclusive courses, practical projects
+            and personalized guidance to accelerate
+            your career
+        </p>
+        <p class="price">₹999</p>
+        <p class="duration">Per month</p>
+        <button>JOIN PREMIUM</button>
+    </div>
+
+
+</body>
+</html>

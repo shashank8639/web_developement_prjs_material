@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day 8 Learning - Position Property</title>
+</head>
+<body>
+
+    <h1>CSS Day 8 Learning: Position Property</h1>
+
+    <p>
+        Today we learned how to control the exact placement of elements using the 
+        <strong>position</strong> property (<code>static</code>, <code>relative</code>, 
+        <code>absolute</code>, <code>fixed</code>) and offset keys 
+        (<code>top</code>, <code>right</code>, <code>bottom</code>, <code>left</code>).
+    </p>
+
+    <hr>
+
+    <h2>1. Position Values Learned</h2>
+
+    <h3>① <code>position: static;</code> (Default)</h3>
+    <ul>
+        <li>Does nothing special; follows normal page flow.</li>
+        <li><code>top</code>, <code>right</code>, <code>bottom</code>, <code>left</code> are completely <strong>ignored</strong>.</li>
+    </ul>
+
+    <h3>② <code>position: relative;</code></h3>
+    <ul>
+        <li>Moves the element relative to its <strong>normal position</strong> using <code>top</code>, <code>left</code>, etc.</li>
+        <li>The original space is still reserved in the page layout.</li>
+        <li><strong>Acts as an anchor (parent reference)</strong> when a child uses <code>position: absolute;</code>.</li>
+    </ul>
+
+    <h3>③ <code>position: absolute;</code></h3>
+    <ul>
+        <li>Removes the element from normal page flow.</li>
+        <li>Positions itself relative to the nearest positioned ancestor (usually a parent with <code>position: relative;</code>).</li>
+        <li>Used for: corner close buttons (<code>❌</code>), notification dots, discount ribbons, badges.</li>
+    </ul>
+
+    <h3>④ <code>position: fixed;</code></h3>
+    <ul>
+        <li>Fixed relative to the <strong>browser window (viewport)</strong>.</li>
+        <li>Stays in the exact same place even when the page is scrolled.</li>
+        <li>Used for: sticky top navbars, floating side panels, WhatsApp/chat buttons.</li>
+        <li>To make a fixed navbar span full width, set <code>top: 0; left: 0; right: 0;</code> (or <code>width: 100%</code>).</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. Offset &amp; Coordinate Properties</h2>
+    <ul>
+        <li><code>top: 10px;</code> — pushes from the top edge.</li>
+        <li><code>right: 0;</code> — pins to the right edge.</li>
+        <li><code>bottom: 0;</code> — pins to the bottom edge.</li>
+        <li><code>left: 20px;</code> — pushes from the left edge.</li>
+        <li><strong>Negative values</strong> (e.g., <code>top: -15px; right: -10px;</code>) pull an absolute badge slightly outside the parent box (like a notification dot).</li>
+    </ul>
+
+    <hr>
+
+    <h2>3. Real Examples Built in Class</h2>
+    <ul>
+        <li><strong>Parent + Inner Box:</strong> <code>.box1 { position: relative; }</code> with <code>.in-box { position: absolute; top: 10px; right: 0; }</code>.</li>
+        <li><strong>Corner Close Button:</strong> Circular <code>❌</code> badge positioned with negative offsets (<code>top: -15px; right: -10px;</code>).</li>
+        <li><strong>Product Card Discount Ribbon:</strong> <code>.product { position: relative; }</code> + <code>.discount { position: absolute; top: 10px; right: 40px; }</code> showing <mark>30% OFF</mark>.</li>
+        <li><strong>Fixed Navbar:</strong> <code>.navbar { position: fixed; top: 0; left: 0; right: 0; }</code> stays at the top while scrolling; main content uses <code>margin-top: 70px;</code> so it doesn't hide behind the navbar.</li>
+    </ul>
+
+    <hr>
+
+    <h2>4. Important Rules to Remember</h2>
+    <ul>
+        <li>An <code>absolute</code> child looks for the nearest ancestor with <code>position: relative</code> (or absolute/fixed). If none exists, it positions relative to the page itself.</li>
+        <li>When using <code>position: fixed</code> for a top navbar, add <code>margin-top</code> to the content below so the navbar doesn't cover the heading.</li>
+        <li><code>position: static</code> ignores <code>top/left/right/bottom</code>—so don't use them with static.</li>
+    </ul>
+
+    <hr>
+    <a href="../index_of_learning.html">Back to Index</a>
+
+</body>
+</html>
