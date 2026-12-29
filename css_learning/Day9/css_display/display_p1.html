@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+        <style>
+            .box{
+                background-color: red;
+                width: 60px;
+                height: 60px; 
+                margin-bottom: 5px;
+                align-content: center;
+                text-align: center;
+                font-weight: bold;
+                color: white;
+                font-size: 30px;
+                display: block;
+            }
+        </style>
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+
+        <br>
+
+        <style>
+            .span-box{
+                /* display: block; */
+                display: inline;
+            }
+        </style>
+        <span class="box span-box">1</span>
+        <span class="box span-box">2</span>
+        <span class="box span-box">3</span>
+
+        <hr>
+
+        <h2>For inline elements height and width will not work</h2>
+        <p>either it is display: inline or span without display both are not effect by height,weight.</p>
+        <style>
+            .inline{
+                background-color: green;
+                
+            }
+        </style>
+        <span class="inline">1</span><span class="inline">2</span><span class="inline">3</span>
+        <hr>
+
+        <style>
+            .span{
+                display: inline-block;
+            }
+        </style>
+
+        <h3>For inline-block value height & width will work</h3>
+        <span class="box span">1</span>
+        <span class="box span">2</span>
+        <span class="box span">3</span>
+
+        <hr>
+        <style>
+            .span3{
+                display: inline-block;
+            }
+            .sp-box2{
+                background-color: blue;
+                display: none;
+            }
+            .sp-box3{
+                background-color: green;
+            }
+        </style>
+
+        <h3>elements used for none</h3>
+        <p>if &emsp; [display:none] &emsp; is used it disappear from doc along with space(not reserved)</p>
+        <span class="box span3 sp-box1">1</span>
+        <span class="box span3 sp-box2">2</span>
+        <span class="box span3 sp-box3">3</span>
+
+        <hr>
+        <style>
+            .span4-box1,.span4-box2, .span4-box3{
+                display: inline-block;
+            }
+            .span4-box2{
+                background-color: blue;
+                visibility: hidden;
+            }
+            .span4-box3{
+                background-color: green;
+            }
+        </style>
+
+        <h3>elements used for hidden</h3>
+        <p>If we want to reserve space for element and also hide <br>
+             use &emsp;  visibility: hidden .</p>
+         <span class="box span4-box1">1</span>
+        <span class="box span4-box2 ">2</span>
+        <span class="box span4-box3">3</span>
+
+
+        <br><br><br>
+
+</body>
+</html>

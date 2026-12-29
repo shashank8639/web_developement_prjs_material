@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+
+            background: linear-gradient(
+                135deg, lightblue, lavender
+            );
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login{
+            width: 260px;
+            padding: 25px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px gray;
+        }
+
+        .login form{
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        input{
+            width: 100%;
+            padding: 12px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+        input:nth-child(2){
+            margin-bottom: 0;
+        }
+        p{
+            margin-top: 0;
+        }
+        button{
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+
+            color: white;
+            background: linear-gradient(
+                135deg,blue,purple
+            );
+        }
+        button:hover{
+            transform: scale(1.05);
+        }
+    </style>
+            <div class="login">
+                <h2></h2>
+                <form>
+                    <label for="email">Username or Email</label>
+
+                    <input type="text" id="email" 
+                            name="email" placeholder="Username or email"
+                            required>
+
+                    <label for="password">Password</label>
+
+                    <input type="password"
+                          id="password" name="password" placeholder="Enter password" required>
+                    <p>
+                        <a href="#">Forgot Password?</a>
+                    </p>
+
+                    <button type="button">Login</button>
+                    
+                </form>
+            </div>
+</body>
+</html>

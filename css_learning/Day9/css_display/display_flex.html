@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .child{
+            background-color: red;
+            height: 60px;
+            width: 60px;
+            place-content: center;
+            text-align: center;
+            font-size: 30px;
+            color: white;
+        }
+        .child:nth-child(2){
+            background-color: blue;
+        }
+        .child:nth-child(3){
+            background-color: green;
+        }
+        .parent{
+            display: flex;
+            height: 120px;
+            border: 3px solid black;
+            background-color: aqua;
+            justify-content: center;
+            align-items: center;
+        }
+        
+    </style>
+
+    <div class="parent">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        <br>
+    </div>
+            <p>justify-content:center &emsp;  & &emsp; align-items:center</p>
+ 
+    <hr>
+
+    <style>
+        .ex-2 {
+            /* justify-content: flex-start;
+            align-items: flex-start; */
+            justify-content: flex-end;
+            align-items: flex-end;
+        }
+    </style>
+    <div class="parent ex-2">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        
+    </div>
+
+    <hr>
+    <style>
+        .ex-3{
+            justify-content: space-around;
+            align-items: center;
+        }
+    </style>
+
+    <div class="parent ex-3">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        
+    </div>
+
+    <hr>
+    <style>
+        .ex-4{
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+    </style>
+
+    <div class="parent ex-4">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        
+    </div>
+
+    <hr>
+
+    <style>
+        .ex-4{
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+    </style>
+
+    <div class="parent ex-4">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        
+    </div>
+
+    <hr>
+    <style>
+        .ex-5{
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+        }
+    </style>
+
+    <div class="parent ex-5">
+        <div class="child">1</div>
+        <div class="child">2</div>
+        <div class="child">3</div>
+        
+    </div>
+
+</body>
+</html>

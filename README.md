@@ -76,7 +76,7 @@ practical implementations, assignments and website development projects.
 
 ## 📘 Module 3: CSS Fundamentals
 
-### 🔵 CSS – Styling, Selectors & Layout
+### 🔵 CSS – Styling, Selectors, Layout & Flexbox
 
 | Day | Core Concepts Covered |
 | :--- | :--- |
@@ -88,12 +88,15 @@ practical implementations, assignments and website development projects.
 | **CSS Day 6** | **Gradients & Card Components:** Linear gradients with direction keywords (`to right`, `to bottom right`, etc.) and degree values (`45deg`, `90deg`, `135deg`, `270deg`), radial gradients (`circle`, `ellipse`, `at top left`, `closest-side`, percentage positions). Building gradient banners, gradient buttons, glowing balls and complete course cards using `letter-spacing`, `word-spacing` and `box-shadow`. |
 | **CSS Day 7** | **Box Model, Display & Position:** Box model layers (content, padding, border, margin), shorthand rules, `box-sizing: border-box`. `display: block`, `inline`, `inline-block`, `none`. `position: static`, `relative`, `absolute`, `fixed`, `sticky`, offset keys (`top`, `right`, `bottom`, `left`), `z-index`, corner ribbons, notification dots, fixed navbar and content spacing. |
 | **CSS Day 8** | **Position Property in Practice:** `position: static` (offsets ignored), `relative` (shifts from normal flow and acts as anchor), `absolute` (removed from flow, positioned relative to nearest positioned ancestor), `fixed` (locked to viewport for sticky navbars/floating panels), negative offsets for close buttons (`❌`), discount ribbons (`30% OFF`) on product cards, `margin-top` compensation for fixed headers. |
+| **CSS Day 9** | **Flexbox, Display & Visibility:** `display: flex`, `justify-content` (`flex-start`, `center`, `flex-end`, `space-around`, `space-between`), `align-items` (`flex-start`, `center`, `flex-end`), `flex-direction: column`, `gap`. Deep dive into `display: block`, `inline`, `inline-block`, `none` vs `visibility: hidden` (space reserved vs collapsed). Practical implementation: full-screen centered Login Card using `100vh`, `linear-gradient`, flex column form, and hover scale effect. |
 
 ### Study Material
 
 [📄 Download CSS Fundamentals – Day 1 to Day 4](css_notes/CSS_Day_1_to_4_Notes.pdf)
 
 [📄 Download Advanced CSS Notes – Day 5 to Day 8](css_notes/CSS_Day_5_to_8_Notes.pdf)
+
+[📄 Download Flexbox & Layout Notes – Day 9](css_notes/CSS_Day_9_Notes.pdf)
 
 ### Important Concepts
 
@@ -114,9 +117,12 @@ practical implementations, assignments and website development projects.
 - RGB, RGBA and Hexadecimal Colors
 - Background Image Properties
 - Box Model
-- Display Property
+- Display Property (`block`, `inline`, `inline-block`, `none`)
+- Visibility (`visibility: hidden`)
 - Position Property (`static`, `relative`, `absolute`, `fixed`)
+- Flexbox (`justify-content`, `align-items`, `flex-direction`, `gap`)
 - Fixed Navbar and Floating Cards
+- Centered Login Card Layout
 - Interactive UI Components
 
 ---
@@ -146,6 +152,7 @@ practical implementations, assignments and website development projects.
 | **CSS Day 6** | Gradient Course Card & Button | Linear Gradient, Radial Gradient, Gradient Banner, Button Hover |
 | **CSS Day 7** | Product Card with Corner Ribbon | Box Model, `box-sizing`, `display: inline-block`, Relative + Absolute Badge |
 | **CSS Day 8** | Fixed Navbar & Product Discount Card | `position: fixed`, `position: absolute`, Negative Offsets, Discount Badge |
+| **CSS Day 9** | Flexbox Alignment & Centered Login Card | `display: flex`, `justify-content`, `align-items`, `gap`, `visibility: hidden`, `100vh` |
 
 ---
 
@@ -166,20 +173,34 @@ Consolidated PDF notes for reference and revision.
 | :---: | :--- | :--- |
 | Part 1 | CSS Day 1 to Day 4 – Selectors, Styling, Transitions, Animations, Transforms, Colors & Backgrounds | [Download PDF](css_notes/CSS_Day_1_to_4_Notes.pdf) |
 | Part 2 | CSS Day 5 to Day 8 – Advanced Selectors, Gradients, Box Model, Display, Position | [Download PDF](css_notes/CSS_Day_5_to_8_Notes.pdf) |
+| Part 3 | CSS Day 9 – Flexbox, Display, Visibility & Login Card | [Download PDF](css_notes/CSS_Day_9_Notes.pdf) |
 
 ---
 
 ## 📝 Practice Assignments
 
+### HTML + CSS Assignment – Expected Look (Reference / Vision)
+
+> These are reference designs to give you an idea. You can design your own version with different colors, images, and styles.
+
+📌 **[View Reference Design PNG](css_notes/HTML_&_CSS_Assignment_Reference.png)**
+
+| Task | Task Description | Key Concepts to Apply |
+| :--- | :--- | :--- |
+| **Task 1** | **Registration Form:** Convert the demonstrated login page into a registration page containing Name, Email, Phone Number, Password, and Confirm Password. | Centered form, background image, `box-shadow`, `display: flex`, `flex-direction: column`, `gap`, `input` styling, `border-radius` |
+| **Task 2** | **Trainer Cards:** Create three trainer cards and arrange them horizontally using Flexbox. Apply previously learned background images, circular profile photographs, shadows, and hover effects. | `display: flex`, `justify-content: center`, `gap`, `background-image`, `border-radius: 50%`, `box-shadow`, `:hover` with `transform: translateY()` |
+| **Task 3** | **Website Improvement:** Upgrade the navigation and course sections of your existing educational website using today's Flexbox properties. | Flexbox navbar (`justify-content: space-between`, `align-items: center`), flex row of course cards (`flex-wrap`, `gap`) |
+
+#### Assignment Downloads
+
 | Assignment | Topics Covered | Resources |
 | :--- | :--- | :--- |
-| HTML Assignment | Day 7 to Day 11 – Tables, Forms, Layouts and Portfolio Website | [Download Assignment PDF](html_notes/HTML_Day_7_to_11_Assignments.pdf) |
-| CSS Assignment | CSS Day 1 to Day 8 – Selectors, Transforms, Gradients, Cards and Positioning | [Download Assignment PDF](css_notes/CSS_Day_1_to_8_Assignments.pdf) |
+| **HTML + CSS Assignment** | Day 7 to Day 12 HTML + CSS Day 1 to Day 9 – Tables, Forms, Portfolios, Transforms, Gradients, Cards, Positioning & Flexbox | [View Reference PNG](css_notes/HTML_&_CSS_Assignment_Reference.png) · [Download Assignment PDF](css_notes/CSS_Day_1_to_9_Assignments.pdf) |
 
 > [!IMPORTANT]
-> Complete the practical assignments independently.
-> Revise the corresponding notes and implement the concepts
-> before proceeding to the next module.
+> Complete all three tasks independently.
+> Use the reference image as a **vision guide**, not a copy-paste target—make your own colors, images, and layout tweaks.
+> Revise the corresponding notes and implement the concepts before proceeding to the next module.
 
 ---
 
@@ -211,7 +232,10 @@ Consolidated PDF notes for reference and revision.
 - RGB vs RGBA vs Hexadecimal Colors
 - Background Size: Contain vs Cover
 - Display: Block vs Inline vs Inline-block vs None
+- `display: none` vs `visibility: hidden`
 - Position: Static vs Relative vs Absolute vs Fixed
+- Flexbox: `justify-content` vs `align-items` vs `gap`
+- `flex-direction: row` vs `column`
 
 ---
 
@@ -237,12 +261,14 @@ Consolidated PDF notes for reference and revision.
 - HTML Tables and Layouts
 - CSS Selectors, Pseudo-Classes and Combinators
 - CSS Box Model & `box-sizing`
-- CSS Display and Position Properties
+- CSS Display, Visibility and Position Properties
+- CSS Flexbox (`justify-content`, `align-items`, `gap`)
 - CSS Transitions and Animations
 - CSS 2D and 3D Transforms
 - CSS Linear and Radial Gradients
 - CSS Colors and Backgrounds
 - Fixed Navbar & Floating Badges
+- Centered Login & Registration Card Layout
 - Chrome Developer Tools
 
 ---
@@ -254,6 +280,8 @@ Consolidated PDF notes for reference and revision.
 | [HTML Notes](html_notes/) | HTML fundamentals and advanced HTML study materials |
 | [CSS Notes – Part 1](css_notes/CSS_Day_1_to_4_Notes.pdf) | CSS Day 1 to Day 4 study materials |
 | [CSS Notes – Part 2](css_notes/CSS_Day_5_to_8_Notes.pdf) | CSS Day 5 to Day 8 study materials |
+| [CSS Notes – Part 3](css_notes/CSS_Day_9_Notes.pdf) | CSS Day 9 Flexbox & Login Card study materials |
+| [Assignment Reference Vision](css_notes/HTML_&_CSS_Assignment_Reference.png) | Visual reference for Task 1, Task 2, and Task 3 |
 
 ---
 
