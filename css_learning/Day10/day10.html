@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Day 10 Learning - Navbar, Dropdown & Sidebar Layout</title>
+</head>
+<body>
+
+    <h1>CSS Day 10 Learning: Flexbox Navbar, CSS Dropdown &amp; Page Layout</h1>
+
+    <p>
+        Today we built a complete navigation bar with a pure CSS hover dropdown menu,
+        a hero banner with a dark image overlay, and a dashboard-style page layout
+        using Flexbox (<code>&lt;aside&gt;</code> sidebar + <code>&lt;main&gt;</code> content).
+    </p>
+
+    <hr>
+
+    <h2>1. Flexbox Navbar</h2>
+    <ul>
+        <li><code>.navbar { display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; }</code></li>
+        <li>Logo stays on the left; navigation links and <code>Book Now</code> button stay on the right.</li>
+        <li><code>.links { display: flex; gap: 30px; align-items: center; }</code> spaces all menu items evenly.</li>
+        <li>Links use <code>transition: color 0.3s;</code> and <code>:hover { color: turquoise; }</code>.</li>
+        <li>CTA button uses a <code>linear-gradient</code> background and <code>:hover { transform: scale(1.05); }</code>.</li>
+    </ul>
+
+    <hr>
+
+    <h2>2. Pure CSS Dropdown Menu</h2>
+    <ul>
+        <li><strong>Parent:</strong> <code>.dropdown { position: relative; }</code> — acts as the anchor for the menu.</li>
+        <li><strong>Menu Box:</strong> <code>.dropdown-content { position: absolute; top: 100%; left: 0; display: none; background-color: white; box-shadow: 0 8px 20px #ccc; border-radius: 10px; }</code></li>
+        <li><strong>Menu Links:</strong> <code>display: block;</code> makes each item stack vertically with <code>padding: 15px 20px;</code> and a bottom border.</li>
+        <li><strong>Show on Hover:</strong> <code>.dropdown:hover .dropdown-content { display: block; }</code> reveals the menu without any JavaScript!</li>
+    </ul>
+
+    <hr>
+
+    <h2>3. Hero Banner with Image Overlay</h2>
+    <ul>
+        <li>Layered background:
+            <br><code>background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.6)), url(../../travel.jpg);</code>
+        </li>
+        <li><code>background-size: cover;</code> + <code>background-position: center;</code> fills the banner nicely.</li>
+        <li>Centered text vertically and horizontally using:
+            <br><code>display: flex; flex-direction: column; justify-content: center; align-items: center;</code>
+        </li>
+    </ul>
+
+    <hr>
+
+    <h2>4. Sidebar + Main Dashboard Layout</h2>
+    <ul>
+        <li><strong>Outer Container:</strong> <code>.layout { display: flex; }</code> puts the sidebar and main content side-by-side.</li>
+        <li><strong>Sidebar (<code>&lt;aside&gt;</code>):</strong> fixed <code>width: 230px;</code>, dark background <code>#1e293b</code>, vertical links using <code>display: flex; flex-direction: column; gap: 12px;</code>.</li>
+        <li><strong>Sidebar Links:</strong> <code>display: block; padding: 15px; border-radius: 8px;</code> with <code>:hover { background-color: #475569; }</code>.</li>
+        <li><strong>Main Area (<code>&lt;main&gt;</code>):</strong> takes remaining space beside the sidebar to display destination cards.</li>
+    </ul>
+
+    <hr>
+
+    <h2>5. Destination Cards with Badge</h2>
+    <ul>
+        <li>Card container uses relative positioning so the <code>.badge</code> (20% OFF) can be pinned with <code>position: absolute;</code>.</li>
+        <li>Photo section uses <code>background-image</code> + <code>background-size: cover;</code>.</li>
+        <li>Card displays destination name, duration, price and a <code>Book Now</code> button.</li>
+    </ul>
+
+    <hr>
+    <a href="../index_of_learning.html">Back to Index</a>
+
+</body>
+</html>

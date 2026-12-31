@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Go Navigation</title>
+
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+        }
+        .navbar{
+            background-color: #0f172a;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo{
+            color: white;
+            font-size: 30px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        .links{
+            display: flex;
+            gap: 30px;
+            align-items: center;
+        }
+        .links a{
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+
+            transition: color 0.3s;
+        }
+        .links a:hover{
+            color: turquoise;
+        }
+        .book-btn {
+            color: white;
+            background: linear-gradient(
+                to right,
+                #0d9488,
+                #14ba86
+            );
+
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+
+            transition: transform 0.3s;
+        }
+        .book-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .banner{
+            height: 450px;
+
+            background-image: linear-gradient(
+                rgba(0,0,0, 0.3),
+                rgba(0,0,0,0.6)
+            ), url(../../travel.jpg);
+
+            background-color: #334155;
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+        }
+
+        .banner h1{
+            font-size: 48px;
+            letter-spacing: 2px;
+        }
+        .banner p{
+            font-size: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="logo">
+            Travel Go
+        </div>
+
+        <div class="links">
+            <a href="#Home">Home</a>
+            <a href="#Destination">Destination</a>
+            <a href="#About">About</a>
+            <a href="#Contact">Contact</a>
+
+            <button class="book-btn">Book Now</button>
+        </div>
+    </nav>
+
+    <section class="banner">
+        <h1>Explore the world</h1>
+        <p>Your Next adventure begins here</p>
+    </section>
+
+</body>
+</html>
