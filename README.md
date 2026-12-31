@@ -89,6 +89,8 @@ practical implementations, assignments and website development projects.
 | **CSS Day 7** | **Box Model, Display & Position:** Box model layers (content, padding, border, margin), shorthand rules, `box-sizing: border-box`. `display: block`, `inline`, `inline-block`, `none`. `position: static`, `relative`, `absolute`, `fixed`, `sticky`, offset keys (`top`, `right`, `bottom`, `left`), `z-index`, corner ribbons, notification dots, fixed navbar and content spacing. |
 | **CSS Day 8** | **Position Property in Practice:** `position: static` (offsets ignored), `relative` (shifts from normal flow and acts as anchor), `absolute` (removed from flow, positioned relative to nearest positioned ancestor), `fixed` (locked to viewport for sticky navbars/floating panels), negative offsets for close buttons (`❌`), discount ribbons (`30% OFF`) on product cards, `margin-top` compensation for fixed headers. |
 | **CSS Day 9** | **Flexbox, Display & Visibility:** `display: flex`, `justify-content` (`flex-start`, `center`, `flex-end`, `space-around`, `space-between`), `align-items` (`flex-start`, `center`, `flex-end`), `flex-direction: column`, `gap`. Deep dive into `display: block`, `inline`, `inline-block`, `none` vs `visibility: hidden` (space reserved vs collapsed). Practical implementation: full-screen centered Login Card using `100vh`, `linear-gradient`, flex column form, and hover scale effect. |
+| **CSS Day 10** | **Flexbox Navbar, CSS Dropdown & Dashboard Layout:** Full-width Flexbox navbar (`justify-content: space-between`, `align-items: center`, `gap`), pure CSS hover dropdown menu using `position: relative` parent + `position: absolute` child + `:hover` to toggle `display: none/block`, hero banner with `linear-gradient(rgba(...)), url(...)` overlay and Flexbox column centering, dashboard layout with `<aside>` sidebar + `<main>` content using Flexbox, and destination cards with absolute-positioned discount badges. |
+
 
 ### Study Material
 
@@ -153,6 +155,7 @@ practical implementations, assignments and website development projects.
 | **CSS Day 7** | Product Card with Corner Ribbon | Box Model, `box-sizing`, `display: inline-block`, Relative + Absolute Badge |
 | **CSS Day 8** | Fixed Navbar & Product Discount Card | `position: fixed`, `position: absolute`, Negative Offsets, Discount Badge |
 | **CSS Day 9** | Flexbox Alignment & Centered Login Card | `display: flex`, `justify-content`, `align-items`, `gap`, `visibility: hidden`, `100vh` |
+| **CSS Day 10** | Travel Website Navbar, Dropdown & Dashboard | Flexbox Navbar, CSS Dropdown, Hero Overlay, Sidebar Layout, Badge Positioning |
 
 ---
 
@@ -236,6 +239,9 @@ Consolidated PDF notes for reference and revision.
 - Position: Static vs Relative vs Absolute vs Fixed
 - Flexbox: `justify-content` vs `align-items` vs `gap`
 - `flex-direction: row` vs `column`
+- Flexbox Navbar (`justify-content: space-between` vs `center`)
+- Pure CSS Dropdown (`position: relative` + `position: absolute` + `:hover`)
+- Flexbox Sidebar Layout (`aside` + `main`)
 
 ---
 
@@ -270,6 +276,8 @@ Consolidated PDF notes for reference and revision.
 - Fixed Navbar & Floating Badges
 - Centered Login & Registration Card Layout
 - Chrome Developer Tools
+- Flexbox Navigation Bars and Dropdown Menus
+- Dashboard Sidebar Layouts (`aside` + `main`)
 
 ---
 
