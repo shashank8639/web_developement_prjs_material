@@ -1,0 +1,86 @@
+.featured-section {
+    margin-bottom: 40px;
+}
+
+.featured-card {
+
+    display: flex;
+    gap: 25px;
+
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 5px 15px #dddddd;
+    border-radius: 15px;
+}
+
+.featured-pic{
+    height: 300px;
+    width: 50%;
+    background-image: url(images/maldives.jpg);
+
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    position: relative;
+}
+
+.offer-badge{
+    background-color: #dc2626;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.featured-content{
+    width: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    gap: 15px;
+}
+
+.featured-content h2 {
+    font-size: 30px;
+    color: #172554;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.package-price {
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.new-price {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0f766e;
+}
+.package-price del{
+    color: #64748b;
+}
+
+/* Why Choose us ? benefits */
+
+.benefits {
+    padding: 50px 30px;
+    border: 3px solid #0f766e;
+    background-color: #f1f5f9;
+    text-align: center;
+}
+
+.benefits h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color: #172554;
+}
+
